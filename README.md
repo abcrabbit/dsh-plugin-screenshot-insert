@@ -1,8 +1,8 @@
 # 截屏标注插入
 
-在输入框的提示词增强按钮旁增加一个浅绿色截屏按钮：macOS 上用系统原生框选截图（Windows 上用应用内框选），可加矩形/箭头标注，点“确定”才把图片插入输入框。
+在输入框的提示词增强按钮旁增加一个浅绿色截屏按钮：可跨屏幕区域截图（截图时自动隐藏 DSH）或从窗口列表选择任意窗口截图，加矩形/箭头标注后点“确定”才插入输入框。
 
-Adds a light-green screenshot button beside the composer's prompt Enhance button. Capture a region with the native macOS selection (in-app framing on Windows), mark it with rectangles and arrows, and confirm to insert the annotated image into the composer.
+Adds a light-green screenshot button beside the composer's prompt Enhance button. Capture cross-screen regions (hiding DSH during the shot) or pick any open window, mark it with rectangles and arrows, and confirm to insert the annotated image into the composer.
 
 ## 安装
 
