@@ -1,5 +1,5 @@
 {
-  "name": "@local/dsh-plugin-screenshot-insert",
+  "name": "dsh-plugin-screenshot-insert",
   "version": "1.2.0",
   "type": "module",
   "description": "Adds a light-green screenshot button beside the prompt Enhance button: capture a screen region (native macOS selection on macOS, in-app framing on Windows), annotate it with rectangles and arrows, then confirm to insert it into the composer.",
